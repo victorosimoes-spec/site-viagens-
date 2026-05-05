@@ -1,0 +1,187 @@
+.cabecalho {
+    background: linear-gradient(90deg, #0f172a, #1e3a8a);
+    color: white; /* cor do texto */
+    padding: 20px;
+    text-align: center;
+}
+
+
+.cabecalho h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.cabecalho p {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.cabecalho p:hover {
+    text-decoration: underline;
+}
+
+.jornada {
+  background-image: url("https://www.todoestudo.com.br/wp-content/uploads/2017/06/montanha.jpg");
+  background-size: 100% 100%;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  text-align: center;
+  color:white;
+  }
+
+  .servicos {
+  background-image: url('https://www.latamairlines.com/content/dam/latamxp/sites/nuestra-flota/liveries/aviones-latam.png');
+    
+    background-size: cover;        /* faz preencher melhor */
+    background-position: center top; /* “sobe” o foco da imagem */
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+
+.servicos h1 {
+  color: white;
+  margin-bottom: 20px;
+  
+}
+
+#lista-servicos {
+  list-style: none;
+  padding: 0;
+  width: 320px;
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+}
+
+#lista-servicos li {
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+  color: white;
+  padding: 12px 16px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.planilha {
+  background-image: url('');
+  border-collapse: collapse;
+  cursor: pointer;
+  width: 50%;
+  font-family: Arial, sans-serif;
+  margin: 40px auto;   
+  display: flex;      
+  flex-direction: column;
+}
+
+  .planilha th, 
+.planilha td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: left;
+  
+}
+
+.planilha th {
+  background-color: #2e577d;
+  color: white;
+}
+
+.planilha tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.planilha tr:hover {
+  background-color: #ddd;
+}
+
+.planilha td:nth-child(0),
+.planilha th:nth-child(0) {
+  text-align: center;     
+  font-weight: bold;       
+  color: #155fc0;      
+}
+
+.inspirese {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  margin: 50px 0;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+
+.inspirese::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.15), transparent 60%);
+  transform: rotate(25deg);
+}
+
+
+.inspirese h1 {
+  margin: 0;
+  font-size: 32px;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 1px;
+}
+
+.bandeiras {
+   margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.bandeiras img {
+  width: 40px; 
+  height: 28px;  
+  border-radius: 4px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.bandeiras img:hover {
+  transform: scale(1.2);
+}
+
+.rodape {
+  background: linear-gradient(90deg, #0f172a, #1e3a8a);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
